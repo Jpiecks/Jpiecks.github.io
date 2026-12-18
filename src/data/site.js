@@ -2,28 +2,28 @@ export const CONTACT_EMAIL = 'bpieckrafale@hotmail.com'
 
 export const NAV = [
   { label: 'About', href: '#about' },
+  { label: 'Network', href: '#latest' },
   { label: 'Malware', href: '#latest' },
-  { label: 'Windows', href: '#latest' },
   { label: 'CTF', href: '#latest' },
   { label: 'Blogs', href: '#latest' },
 ]
 
 export const SUBTITLE =
-  'Security Research // Malware Analysis, Windows Internals & CTF Writeups'
+  'Network & Systems // Security Research, Malware Analysis & CTF Writeups'
 
 export const BIO =
-  "I'm basically another cybersec guy who loves taking things apart to see how they work. I spend my time playing (CTFs), reversing malwares, and hunting for bugs in websites to help keep them safe. If it's made of code, I probably want to break it open and learn from it."
+  "Network engineer who spends the rest of his time taking things apart. I run and troubleshoot the infrastructure side of things, then go home and reverse malware, play CTFs, and hunt for bugs in web apps. Both jobs come down to one question: how does this actually work, and where does it break."
 
 export const MARQUEE = [
+  'NETWORK & SYSTEMS',
   'MALWARE ANALYSIS',
   'WINDOWS INTERNALS',
   'REVERSE ENGINEERING',
   'CTF WRITEUPS',
-  'ANTI-DEBUG BYPASS',
   'HYPERVISOR EVASION',
 ]
 
-export const HERO_META_LEFT = ['0x00 // REVERSE ENGINEERING', 'ANTI-DEBUG BYPASS', 'KVM HYPERVISOR EVASION']
+export const HERO_META_LEFT = ['0x00 // NETWORK & SECURITY', 'MALWARE ANALYSIS', 'KVM HYPERVISOR EVASION']
 
 export const PROJECTS = [
   {

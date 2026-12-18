@@ -25,9 +25,9 @@ export default function About() {
             Jpieck.s
           </h2>
           <div className="label flex flex-col gap-1.5 text-white/35">
-            <span>ROLE: SECURITY RESEARCHER</span>
-            <span>FOCUS: MALWARE / WINDOWS</span>
-            <span>ENV: x64_DBG / KVM</span>
+            <span>ROLE: NETWORK / SECURITY</span>
+            <span>FOCUS: NETWORKING / MALWARE</span>
+            <span>ENV: x64_DBG / KVM / WIRESHARK</span>
             <span className="text-acid">STATUS: ONLINE</span>
           </div>
         </motion.div>
@@ -43,10 +43,10 @@ export default function About() {
           </p>
           <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3 border-t border-white/10 pt-5">
             <span className="label text-white/35">DOMAINS</span>
+            <span className="label text-white/70">NETWORKING</span>
+            <span className="label text-white/70">SYSTEMS / INFRA</span>
             <span className="label text-white/70">MALWARE ANALYSIS</span>
-            <span className="label text-white/70">WINDOWS INTERNALS</span>
             <span className="label text-white/70">CTF</span>
-            <span className="label text-white/70">WEB APP BUG HUNTING</span>
           </div>
         </motion.div>
       </div>
